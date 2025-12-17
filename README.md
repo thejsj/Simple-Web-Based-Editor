@@ -1,6 +1,6 @@
 # Simple Web-Based Editor
 
-[screeshot.png](screenshot.png)
+![screeshot.png](screenshot.png)
 
 A web-based text editor built from scratch with TypeScript. It's got a proper document model, handles Unicode like a champ, and has full undo/redo support.
 
